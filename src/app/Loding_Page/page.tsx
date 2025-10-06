@@ -785,7 +785,7 @@ export default function NavBar() {
 
       {/* Footer */}
       <footer className="bg-[#043351] text-white text-center py-4">
-        &copy; 2024 Ahmad Rezky Permana. All rights reserved.
+        &copy; 2025 Ahmad Rezky Permana. All rights reserved.
       </footer>
     </div>
   );
